@@ -1,0 +1,6 @@
+{
+  "name": "Daily Income & Expense Tracker",
+  "description": "แอปพลิเคชันบันทึกรายรับ-รายจ่ายประจำวัน พร้อมสรุปยอดคงเหลือ กราฟวิเคราะห์ งบประมาณ การส่งออก Excel/CSV โหมดออฟไลน์ และระบบบันทึกฐานข้อมูลลง Google Drive / Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
